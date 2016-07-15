@@ -2,7 +2,7 @@ This code base is a re-implementation of [PhysiCloud](https://github.com/hypower
 
 To get started deploying your own PhysiCloud, we have several pages that focus on setup and configuration on PCs and Raspberry Pis:
 * [Runtime Dependencies](https://github.com/hypower-org/physicloud-experimental/wiki/Runtime-Dependencies)
-* [Raspbery Pi Setup](https://github.com/hypower-org/physicloud-experimental/wiki/Raspbery-Pi-Setup)
+* [Raspbery Pi Setup](https://github.com/hypower-org/physicloud-experimental/wiki/Raspberry-Pi-Setup)
 * [Network Setup](https://github.com/hypower-org/physicloud-experimental/wiki/Network-Setup)
 * [Example](https://github.com/hypower-org/physicloud-experimental/wiki/Example)
 
