@@ -11,3 +11,8 @@
       * sudo apt-get install build-essential git vim oracle-java8-jdk
 
 # Sensor/Actuator Devices
+
+* Throughout our development process, we have been adding functionality for Phidget devices.   
+* Thus far, PhysiCloud acknowledges the Spatial Phidget, Phidget GPS, Phidget RFID, and the Phidget Interface Kit device.  
+
+* PhysiCloud does not yet support actuators. 
