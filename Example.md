@@ -1,0 +1,1 @@
+This page describes an example PhysiCloud deployment that clusters a laptop with a collection of Raspberry Pis.
