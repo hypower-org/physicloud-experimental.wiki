@@ -6,3 +6,4 @@ Eclipse 4.5.2
 Counterclockwise plug-in  
 m2e plug-in  
 Maven  
+Phidget21.jar
