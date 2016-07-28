@@ -12,6 +12,10 @@
 PhysiCloud should now be running on each Raspberry Pi and all devices running the launcher should automatically cluster.
 
 
+
+Alternatively, a user can run an interact with the PhysiCloud framework using Clojure code found in the  [PhysiLang repository](https://github.com/hypower-org/physilang).  
+
+
 1. Import the PhysiLang repository into the Eclipse IDE. Using the three steps above, start PhysiCloud on the Raspberry Pi systems.  
 2. In the PhysiLang project, open experimental.clj, right click on the code, and select "Run As" -> "Clojure Application".  
 3. A Clojure REPL (Read Eval Print Loop) will begin next to the Console in Eclipse. Right click on experimental.clj once again, then select "Clojure" -> "Load file in REPL".  
