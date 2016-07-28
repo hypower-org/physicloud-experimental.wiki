@@ -12,6 +12,8 @@
 PhysiCloud should now be running on each Raspberry Pi and all devices running the launcher should automatically cluster.
 
 
+# Interacting with the PhysiCloud Framework
+
 
 Alternatively, a user can run an interact with the PhysiCloud framework using Clojure code found in the  [PhysiLang repository](https://github.com/hypower-org/physilang).  
 
