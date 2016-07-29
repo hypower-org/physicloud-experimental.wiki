@@ -1,7 +1,7 @@
 # Hardware
 The PhysiCloud Framework currently supports:  
-* Raspberry Pi 3 model B  
-* Raspberry Pi 2 model B
+* Raspberry Pi 3 model B running Raspbian Jessie  
+* Raspberry Pi 2 model B running Raspbian Jessie  
 * Phidget Interface Kit, which includes analog and digital inputs, and digital output  
 * Also supported: Phidget RFID sensor, Phidget GPS sensor, and Phidget Spatial sensor  
 
